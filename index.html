@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+    /* ===== CHAT BOX ===== */
+
+
+.chat-btn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    background:#151515;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    z-index:999;
+
+}
+
+
+
+.chat-box{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:100px;
+
+    width:320px;
+
+    background:white;
+
+    border-radius:10px;
+
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+
+    display:none;
+
+    overflow:hidden;
+
+    z-index:999;
+
+
+}
+
+
+
+.chat-header{
+
+    background:#151515;
+
+    color:white;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-weight:bold;
+
+}
+
+
+
+.chat-header span{
+
+    cursor:pointer;
+
+}
+
+
+
+.chat-mensajes{
+
+    height:250px;
+
+    overflow-y:auto;
+
+    padding:10px;
+
+}
+
+
+
+.bot{
+
+    background:#faf7ef;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+}
+
+
+
+.usuario{
+
+    background:#151515;
+
+    color:white;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    text-align:right;
+
+    font-size:14px;
+
+}
+
+
+
+.chat-input{
+
+    display:flex;
+
+    border-top:1px solid #ddd;
+
+}
+
+
+
+.chat-input input{
+
+    flex:1;
+
+    padding:10px;
+
+    border:none;
+
+    outline:none;
+
+}
+
+
+
+.chat-input button{
+
+    background:#151515;
+
+    color:white;
+
+    border:none;
+
+    padding:10px;
+
+    cursor:pointer;
+
+}
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f5f5;
+}
+
+
+/* LOGO */
+
+.logo{
+    height:300px;
+    background:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo img{
+    width:90%;
+    height:300px;
+    object-fit:contain;
+}
+
+
+/* NOMBRE */
+
+.titulo{
+    text-align:center;
+    background:white;
+    padding-bottom:15px;
+}
+
+
+/* MENU */
+
+nav{
+    background:#151515;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+
+
+/* CONTENIDO */
+
+.contenedor{
+    width:90%;
+    margin:20px auto;
+    background:white;
+    display:flex;
+}
+
+
+/* SLIDER */
+
+.imagen{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+.slider{
+    width:90%;
+    height:330px;
+    overflow:hidden;
+}
+
+
+.slides{
+    display:flex;
+    transition:0.5s;
+}
+
+
+.slides img{
+
+    width:100%;
+    height:300px;
+    object-fit:contain;
+    flex-shrink:0;
+
+}
+
+
+/* PUNTOS */
+
+.puntos{
+    text-align:center;
+    margin-top:10px;
+}
+
+
+.puntos span{
+
+    display:inline-block;
+    width:10px;
+    height:10px;
+    background:#777;
+    border-radius:50%;
+    margin:5px;
+    cursor:pointer;
+
+}
+
+
+.puntos span:hover{
+    background:black;
+}
+
+
+
+/* TEXTO */
+
+.info{
+
+    width:50%;
+    padding:20px;
+
+    /* COLOR CREMA SUAVE */
+    background:#faf7ef;
+
+}
+
+
+.info h2{
+
+    margin-top:0;
+
+}
+
+
+.info p{
+
+    font-size:14px;
+
+    line-height:1.5;
+
+}
+
+
+.linea{
+
+    border-bottom:1px solid #ddd;
+
+    margin:15px 0;
+
+}
+
+
+
+
+/* PIE DE PAGINA */
+
+
+.footer{
+
+    margin-top:30px;
+
+}
+
+
+.footer-top{
+
+    background:#151515;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    text-align:center;
+
+    padding:30px 20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.footer-item{
+
+    width:180px;
+
+    margin:10px;
+
+}
+
+
+.footer-item h3{
+
+    font-size:14px;
+
+    margin-bottom:10px;
+
+}
+
+
+.footer-item p{
+
+    font-size:13px;
+
+    color:#ddd;
+
+}
+
+
+.footer-bottom{
+
+    background:#f0f0f0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 30px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.contacto{
+
+    color:#5bbf7b;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+
+.redes img{
+
+    width:50px;
+
+    height:50px;
+
+    margin:5px;
+
+}
+
+/* ===== POPUP NUEVA RECETA ===== */
+
+.popup{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+}
+
+.popup-contenido{
+    background:white;
+    width:400px;
+    max-width:90%;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.popup-contenido h2{
+    margin-top:0;
+    color:#151515;
+}
+
+.imagen-receta{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border:none;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#777;
+    margin:15px 0;
+    font-size:18px;
+}
+
+.cerrar-popup{
+    background:#151515;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.cerrar-popup:hover{
+    background:#333;
+}
+</style>
+
+</head>
+
+
+<body>
+<!-- POPUP NUEVA RECETA -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-contenido">
+
+        <h2>🍽 Nueva receta disponible</h2>
+
+        <p>Descubre nuestra nueva receta especial.</p>
+
+        <div class="imagen-receta">
+
+       <img src="langosta2.jpg">
+
+        </div>
+
+        <button class="cerrar-popup" onclick="cerrarPopup()">
+            Ver después
+        </button>
+
+    </div>
+
+</div>
+
+
+<div class="logo">
+
+<img src="centollo logo.png">
+
+</div>
+
+
+
+<div class="titulo">
+
+</div>
+
+
+
+<nav>
+
+<a href="index.html">Inicio</a>
+
+<a href="menu (1).html">Menú</a>
+
+<a href="reservas (1).html">Reservas</a>
+
+<a href="ubicacion (1).html">Ubicación</a>
+
+<a href="contactos (1).html">Contacto</a>
+
+</nav>
+
+
+
+
+
+<section class="contenedor">
+
+
+
+<div class="imagen">
+
+
+<div class="slider">
+
+
+<div class="slides" id="slides">
+
+
+<img src="cangrejo67.png">
+
+<img src="waluigui.jpg">
+
+<img src="mrkrabs.png">
+
+<img src="halflife.jpg">
+
+<img src="cangrejo.jpg">
+
+
+</div>
+
+
+
+<div class="puntos">
+
+
+<span onclick="irImagen(0)"></span>
+
+<span onclick="irImagen(1)"></span>
+
+<span onclick="irImagen(2)"></span>
+
+<span onclick="irImagen(3)"></span>
+
+<span onclick="irImagen(4)"></span>
+
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="info">
+
+
+<h2>Centollo</h2>
+
+
+<p>
+
+También conocido como Charrango o Txangurro.
+
+Es un crustáceo marino muy apreciado por su sabor.
+
+</p>
+
+
+
+<div class="linea"></div>
+
+
+
+<p>
+
+
+<b>Centollo Maya sp.</b><br>
+
+Reino: Animalia<br>
+
+Familia: Majidae<br>
+
+Peso: 500 g - 1 kg<br>
+
+Dimensiones: 12 - 20 cm
+
+
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+<footer class="footer">
+
+
+<div class="footer-top">
+
+
+<div class="footer-item">
+
+<img src="1911.jpg" class="icono-verde">
+
+<h3>MÁS DE 100 AÑOS</h3>
+
+<p>Desde 1911 trabajando con el mejor producto del mar</p>
+
+</div>
+
+
+
+<div class="footer-item">
+
+<img src="pescado.jpg" class="icono-verde">
+
+<h3>EL PRODUCTO MÁS FRESCO</h3>
+
+<p>Pescados y mariscos directos de la lonja</p>
+
+</div>
+
+
+
+<div class="footer-item">
+
+<img src="cerebro.jpg" class="icono-verde">
+
+<h3>AHUMADOS ARTESANALES</h3>
+
+<p>Descubre nuestros procesos de ahumado</p>
+
+</div>
+
+
+
+<div class="footer-item">
+
+<img src="tiendita.jpg" class="icono-verde">
+
+<h3>TIENDA PROPIA</h3>
+
+<p>También te servimos en nuestra tienda física</p>
+
+</div>
+
+
+
+<div class="footer-item">
+
+<img src="caña.jpg" class="icono-verde">
+
+<h3>SELECCIONAMOS POR TI</h3>
+
+<p>Despreocúpate y disfruta del mejor género del mar</p>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="footer-bottom">
+
+
+<div class="contacto">
+
+Carrera 1 #93-50 Chicó Alto, Bogotá<br>
+
+☎ Tel: (+57) 316 690 0508<br>
+
+✉ servicioalcliente@tramonti.com.co
+
+
+</div>
+
+
+
+<div class="redes">
+
+
+<a href="#"><img src="facebook.png"></a>
+
+<a href="#"><img src="twitter.jpg"></a>
+
+<a href="#"><img src="wasap.jpg"></a>
+
+<a href="#"><img src="telegrama.png"></a>
+
+
+</div>
+
+
+</div>
+
+
+
+</footer>
+
+
+<!-- CHAT BOX -->
+
+<div class="chat-btn" onclick="abrirChat()">
+💬
+</div>
+
+
+<div class="chat-box" id="chat">
+
+    <div class="chat-header">
+        Chat Centollo
+        <span onclick="cerrarChat()">✖</span>
+    </div>
+
+
+    <div class="chat-mensajes" id="mensajes">
+
+        <p class="bot">
+        Hola 👋 ¿En qué podemos ayudarte?
+        </p>
+
+    </div>
+
+
+    <div class="chat-input">
+
+        <input type="text" id="texto" placeholder="Escribe un mensaje...">
+
+        <button onclick="enviarMensaje()">Enviar</button>
+
+    </div>
+
+
+</div>
+
+<script>
+
+
+let posicion = 0;
+
+
+function irImagen(numero){
+
+
+let slides = document.getElementById("slides");
+
+
+posicion = numero;
+
+
+slides.style.transform =
+
+"translateX(" + (-posicion * 100) + "%)";
+
+
+}
+
+
+
+function mover(){
+
+
+let total = document.getElementById("slides").children.length;
+
+
+posicion++;
+
+
+if(posicion >= total){
+
+posicion=0;
+
+}
+
+
+irImagen(posicion);
+
+
+}
+
+
+setInterval(mover,6000);
+
+function cerrarPopup(){
+
+    document.getElementById("popup").style.display = "none";
+
+}
+function abrirChat(){
+
+document.getElementById("chat").style.display="block";
+
+}
+
+
+function cerrarChat(){
+
+document.getElementById("chat").style.display="none";
+
+}
+
+
+
+function enviarMensaje(){
+
+let texto=document.getElementById("texto").value;
+
+
+if(texto=="") return;
+
+
+
+let mensajes=document.getElementById("mensajes");
+
+
+
+mensajes.innerHTML += 
+
+"<p class='usuario'>"+texto+"</p>";
+
+
+
+setTimeout(function(){
+
+
+mensajes.innerHTML += 
+
+"<p class='bot'>Gracias por escribirnos 🦀 pronto te responderemos.</p>";
+
+mensajes.scrollTop=mensajes.scrollHeight;
+
+
+},800);
+
+
+
+document.getElementById("texto").value="";
+
+
+}
+</script>
+
+
+
+</body>
+</html>

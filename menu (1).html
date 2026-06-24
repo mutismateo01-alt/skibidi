@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú - El Centollo</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f6f9;
+}
+
+/* ===== CABECERA ===== */
+
+.logo{
+    height:300px;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo img{
+    width:90%;
+    height:300px;
+    object-fit:contain;
+}
+
+nav{
+    background:#151515;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+/* CONTENIDO */
+.contenido{
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+/* PLATOS */
+.platos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.plato {
+    display: flex;
+    width: 90%;
+    max-width: 800px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+    position: relative;
+}
+
+.plato img {
+    width: 200px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.plato-info {
+    flex: 1;
+    padding: 15px 20px;
+    position: relative;
+}
+
+.plato-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #1a2b3c;
+}
+
+.plato-info p {
+    margin: 0 0 12px 0;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+.bookmark {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: #999;
+    font-size: 20px;
+}
+
+.precio {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: #000000;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ===== FOOTER ===== */
+
+.footer{
+    margin-top:50px;
+}
+
+.footer-top{
+    background:#151515;
+    color:white;
+    display:flex;
+    justify-content:space-around;
+    text-align:center;
+    padding:30px 20px;
+    flex-wrap:wrap;
+}
+
+.footer-item{
+    width:180px;
+    margin:10px;
+}
+
+.icono-verde{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+
+.footer-item h3{
+    font-size:14px;
+    margin-bottom:10px;
+}
+
+.footer-item p{
+    font-size:13px;
+    color:#ddd;
+}
+
+.footer-bottom{
+    background:#f0f0f0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    flex-wrap:wrap;
+}
+
+.contacto{
+    color:#5bbf7b;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.redes img{
+    width:50px;
+    height:50px;
+    margin:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- CABECERA -->
+<div class="logo">
+    <img src="centollo logo.png">
+</div>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu (1).html">Menú</a>
+    <a href="reservas (1).html">Reservas</a>
+    <a href="ubicacion (1).html">Ubicación</a>
+    <a href="contactos (1).html">Contacto</a>
+</nav>
+
+<!-- CONTENIDO -->
+<section class="contenido">
+    <h2 style="margin-bottom: 25px;">Nuestro Menú Especial de Centollo</h2>
+
+    <div class="platos-container">
+
+        <!-- AQUÍ VAN TUS 10 PRODUCTOS TAL CUAL LOS TENÍAS -->
+        <!-- (NO SE BORRÓ NINGUNO) -->
+
+        <div class="plato">
+            <img src="falsa_mousse_centollo00.jpg">
+            <div class="plato-info">
+                <h3>Falsa mousse centollo en cucharitas</h3>
+                <p>Huevos cocidos, palitos de cangrejo, mejillones, berberechos, mayonesa y nata</p>
+                <div class="meta">
+                    <span>🍳 1 Cooksnap</span>
+                    <span>👤 Berta Álvarez</span>
+                </div>
+                <div class="precio">$18.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="crema.webp">
+            <div class="plato-info">
+                <h3>Crema de centolla con crujiente de pan</h3>
+                <p>Centollas cocidas, cebolla, leche, maicena, nuez moscada y pan rallado</p>
+                <div class="meta">
+                    <span>⏱ 50 min</span>
+                    <span>👥 8-10</span>
+                    <span>👤 Arianne</span>
+                </div>
+                <div class="precio">$26.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="palta.webp">
+            <div class="plato-info">
+                <h3>Palta rellena con salpicón de centolla</h3>
+                <p>Carne de centolla, cebolla morada, pimiento, apio, cilantro y mayonesa</p>
+                <div class="meta">
+                    <span>⏱ 30 min</span>
+                    <span>👥 2</span>
+                    <span>👤 Jon Michelena</span>
+                </div>
+                <div class="precio">$22.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="empanadas.jfif">
+            <div class="plato-info">
+                <h3>Empanadas de chupe de centolla con camarones</h3>
+                <p>Centolla, camarones, cebolla, mantequilla y masa fresca</p>
+                <div class="meta">
+                    <span>⏱ 2 horas</span>
+                    <span>👥 14-15</span>
+                    <span>👤 Jon Michelena</span>
+                </div>
+                <div class="precio">$24.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="centolla.webp">
+            <div class="plato-info">
+                <h3>Mariscada de crustáceos y centolla rellena</h3>
+                <p>Centolla viva, conchas finas, gambas, limones, ajos y perejil</p>
+                <div class="meta">
+                    <span>👥 4 personas</span>
+                    <span>👤 Alexis Urrutia</span>
+                </div>
+                <div class="precio">$42.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="mariscadaalvapor.webp">
+            <div class="plato-info">
+                <h3>Centollo al vapor con mantequilla de ajo</h3>
+                <p>Centollo fresco, mantequilla, ajo, limón y perejil</p>
+                <div class="meta">
+                    <span>⏱ 25 min</span>
+                    <span>👥 2</span>
+                </div>
+                <div class="precio">$35.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="ensaladacontomate.webp">
+            <div class="plato-info">
+                <h3>Ensalada fresca de centolla</h3>
+                <p>Tomate, limón, aceite de oliva y carne de centolla</p>
+                <div class="meta">
+                    <span>⏱ 25 min</span>
+                    <span>👥 2</span>
+                </div>
+                <div class="precio">$36.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="ceviche.webp">
+            <div class="plato-info">
+                <h3>Ceviche fresco de centolla</h3>
+                <p>Limón, cebolla morada, cilantro y ají suave</p>
+                <div class="meta">
+                    <span>⏱ 15 min</span>
+                    <span>👥 2</span>
+                    <span>👤 Cocina marina</span>
+                </div>
+                <div class="precio">$30.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="cangreburger.webp">
+            <div class="plato-info">
+                <h3>Hamburguesa gourmet de centolla</h3>
+                <p>Pan brioche, centolla, lechuga, tomate y salsa especial</p>
+                <div class="meta">
+                    <span>⏱ 20 min</span>
+                    <span>👥 1-2</span>
+                    <span>👤 Chef del Centollo</span>
+                </div>
+                <div class="precio">$32.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+        <div class="plato">
+            <img src="camaron.webp">
+            <div class="plato-info">
+                <h3>Paella de mariscos con centolla</h3>
+                <p>Arroz, centolla, camarones, calamares, pimientos y azafrán</p>
+                <div class="meta">
+                    <span>⏱ 45 min</span>
+                    <span>👥 3-4</span>
+                    <span>👤 Cocina mediterránea</span>
+                </div>
+                <div class="precio">$45.000</div>
+                <div class="bookmark">🔖</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-item">
+            <img src="1911.jpg" class="icono-verde">
+            <h3>MÁS DE 100 AÑOS</h3>
+            <p>Desde 1911 trabajando con el mejor producto del mar</p>
+        </div>
+
+        <div class="footer-item">
+            <img src="pescado.jpg" class="icono-verde">
+            <h3>EL PRODUCTO MÁS FRESCO</h3>
+            <p>Pescados y mariscos directos de la lonja</p>
+        </div>
+
+        <div class="footer-item">
+            <img src="cerebro.jpg" class="icono-verde">
+            <h3>AHUMADOS ARTESANALES</h3>
+            <p>Descubre nuestros procesos de ahumado</p>
+        </div>
+
+        <div class="footer-item">
+            <img src="tiendita.jpg" class="icono-verde">
+            <h3>TIENDA PROPIA</h3>
+            <p>También te servimos en nuestra tienda física</p>
+        </div>
+
+        <div class="footer-item">
+            <img src="caña.jpg" class="icono-verde">
+            <h3>SELECCIONAMOS POR TI</h3>
+            <p>Despreocúpate y disfruta del mejor género del mar</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <div class="contacto">
+            Carrera 1 #93-50 Chicó Alto, Bogotá<br>
+            ☎ Tel: (+57) 316 690 0508<br>
+            ✉ servicioalcliente@tramonti.com.co
+        </div>
+
+        <div class="redes">
+            <img src="facebook.png">
+            <img src="twitter.jpg">
+            <img src="wasap.jpg">
+            <img src="telegrama.png">
+        </div>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

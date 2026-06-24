@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contacto - El Centollo</title>
+
+
+<style>
+
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    margin:0;
+
+    background:#f1f3f4;
+
+}
+
+
+
+/* ===== CABECERA ===== */
+
+
+.logo{
+
+    height:300px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.logo img{
+
+    width:90%;
+
+    height:300px;
+
+    object-fit:contain;
+
+}
+
+
+
+nav{
+
+    background:#151515;
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:20px;
+
+    font-weight:bold;
+
+    font-size:14px;
+
+}
+
+
+
+nav a:hover{
+
+    color:#9dd6ff;
+
+}
+
+
+
+/* ===== TITULO ===== */
+
+
+h1{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    color:#202124;
+
+}
+
+
+
+p{
+
+    text-align:center;
+
+    color:#5f6368;
+
+}
+
+
+
+
+
+/* ===== FORMULARIO GOOGLE FORMS ===== */
+
+
+form{
+
+
+    width:90%;
+
+
+    max-width:650px;
+
+
+    margin:30px auto;
+
+
+    background:white;
+
+
+    padding:35px;
+
+
+    border-radius:10px;
+
+
+    border-top:10px solid #673ab7;
+
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+
+
+}
+
+
+
+label{
+
+
+    display:block;
+
+
+    margin-top:18px;
+
+
+    margin-bottom:8px;
+
+
+    font-weight:600;
+
+
+    color:#202124;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+input, textarea{
+
+
+    width:100%;
+
+
+    padding:14px;
+
+
+    border:none;
+
+
+    border-bottom:2px solid #ddd;
+
+
+    background:#fafafa;
+
+
+    font-size:14px;
+
+
+    outline:none;
+
+
+    box-sizing:border-box;
+
+
+}
+
+
+
+input:focus,
+textarea:focus{
+
+
+    border-bottom:2px solid #673ab7;
+
+
+}
+
+
+
+textarea{
+
+
+    height:140px;
+
+
+    resize:none;
+
+
+}
+
+
+
+/* BOTON */
+
+
+button{
+
+
+    margin-top:20px;
+
+
+    padding:12px 25px;
+
+
+    background:#673ab7;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    border-radius:5px;
+
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+button:hover{
+
+
+    background:#512da8;
+
+
+}
+
+
+
+
+
+/* ===== FOOTER ===== */
+
+
+.footer{
+
+    margin-top:50px;
+
+}
+
+
+
+.footer-top{
+
+    background:#151515;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    text-align:center;
+
+    padding:30px 20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.footer-item{
+
+    width:180px;
+
+    margin:10px;
+
+}
+
+
+
+.icono-verde{
+
+    width:70px;
+
+    height:70px;
+
+    object-fit:contain;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.footer-item h3{
+
+    font-size:14px;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.footer-item p{
+
+    font-size:13px;
+
+    color:#ddd;
+
+}
+
+
+
+.footer-bottom{
+
+    background:#f0f0f0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 30px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.contacto{
+
+    color:#5bbf7b;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+}
+
+
+
+.redes img{
+
+    width:50px;
+
+    height:50px;
+
+    margin:5px;
+
+}
+
+/* ===== SECCION CONTACTO EXTRA ===== */
+
+/* ===== SECCION CONTACTO EXTRA ===== */
+
+.contacto-extra{
+    background:#f4ead3;
+    padding:25px 15px;
+    margin-top:25px;
+}
+
+.contacto-extra-titulo{
+    text-align:center;
+}
+
+.contacto-extra-titulo h2{
+    font-family:Georgia, serif;
+    font-style:italic;
+    font-size:28px;
+    color:#333;
+    margin:5px 0;
+}
+
+.contacto-extra-titulo::before{
+    content:"";
+    display:block;
+    width:80px;
+    height:1px;
+    background:#555;
+    margin:0 auto 10px auto;
+}
+
+.contacto-extra-titulo::after{
+    content:"";
+    display:block;
+    width:80px;
+    height:1px;
+    background:#555;
+    margin:10px auto 0 auto;
+}
+
+.contacto-extra-titulo p{
+    max-width:700px;
+    margin:auto;
+    color:#444;
+    font-size:14px;
+}
+
+.contacto-extra-contenido{
+    background:white;
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:25px 15px;
+}
+
+.contacto-extra-columna{
+    width:250px;
+    margin:10px;
+}
+
+.contacto-extra-columna h3{
+    font-family:Georgia, serif;
+    font-style:italic;
+    font-size:22px;
+    color:#333;
+    margin-bottom:10px;
+}
+
+.contacto-extra-columna p{
+    text-align:left;
+    font-size:14px;
+    line-height:1.6;
+    color:#444;
+}
+
+.correo-verde{
+    color:#4caf7d;
+    font-weight:bold;
+}
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- ===== CABECERA ===== -->
+
+
+<div class="logo">
+
+<img src="centollo logo.png">
+
+</div>
+
+
+
+<nav>
+
+
+<a href="index.html">Inicio</a>
+
+<a href="menu (1).html">Menú</a>
+
+<a href="reservas (1).html">Reservas</a>
+
+<a href="ubicacion (1).html">Ubicación</a>
+
+<a href="contactos (1).html">Contacto</a>
+
+
+</nav>
+
+
+
+
+
+<!-- ===== CONTENIDO ===== -->
+
+
+
+<h1>Contacto</h1>
+
+
+<p>Escríbenos tu mensaje.</p>
+
+
+
+<form>
+
+
+
+<label>Correo electrónico</label>
+
+
+<input type="email" placeholder="Tu respuesta">
+
+
+
+<label>Nombre</label>
+
+
+<input type="text" placeholder="Tu respuesta">
+
+
+
+<label>Teléfono</label>
+
+
+<input type="tel" placeholder="Tu respuesta">
+
+
+
+<label>Motivo de contacto</label>
+
+
+<input type="text" placeholder="Ej: Reserva, pregunta, sugerencia...">
+
+
+
+<label>Mensaje</label>
+
+
+<textarea placeholder="Tu respuesta"></textarea>
+
+
+
+
+<button type="submit">
+
+Enviar
+
+</button>
+
+
+
+</form>
+
+<section class="contacto-extra">
+
+    <div class="contacto-extra-titulo">
+
+        <h2>Contacto</h2>
+
+        <p>
+            Ante cualquier duda o sugerencia, por favor,
+            póngase en contacto con nosotros.
+            Estamos aquí para atenderle.
+        </p>
+
+    </div>
+
+</section>
+
+<div class="contacto-extra-contenido">
+
+    <div class="contacto-extra-columna">
+
+        <h3>Atención al cliente</h3>
+
+        <p>
+            Lunes a viernes de 8:00 a 14:30 horas.<br><br>
+
+            Sábados de 8:00 a 14:00 horas.<br><br>
+
+            Domingos y festivos cerrada.
+        </p>
+
+    </div>
+
+    <div class="contacto-extra-columna">
+
+        <h3>Datos de contacto</h3>
+
+        <p>
+            Dirección: Carrera 1 #93-50 Chicó Alto, Bogotá<br><br>
+
+            Teléfono: (+57) 316 690 0508<br><br>
+
+            Fax: 91 553 77 36<br><br>
+
+            Email:
+            <span class="correo-verde">
+                servicioalcliente@tramonti.com.co
+            </span>
+        </p>
+
+    </div>
+
+</div>
+
+
+
+
+<!-- ===== FOOTER ===== -->
+
+
+<footer class="footer">
+
+
+<div class="footer-top">
+
+
+<div class="footer-item">
+
+<img src="1911.jpg" class="icono-verde">
+
+<h3>MÁS DE 100 AÑOS</h3>
+
+<p>Desde 1911 trabajando con el mejor producto del mar</p>
+
+</div>
+
+
+
+<div class="footer-item">
+
+<img src="pescado.jpg" class="icono-verde">
+
+<h3>EL PRODUCTO MÁS FRESCO</h3>
+
+<p>Pescados y mariscos directos de la lonja</p>
+
+</div>
+
+
+
+
+<div class="footer-item">
+
+<img src="cerebro.jpg" class="icono-verde">
+
+<h3>AHUMADOS ARTESANALES</h3>
+
+<p>Descubre nuestros procesos de ahumado</p>
+
+</div>
+
+
+
+
+<div class="footer-item">
+
+<img src="tiendita.jpg" class="icono-verde">
+
+<h3>TIENDA PROPIA</h3>
+
+<p>También te servimos en nuestra tienda física</p>
+
+</div>
+
+
+
+
+<div class="footer-item">
+
+<img src="caña.jpg" class="icono-verde">
+
+<h3>SELECCIONAMOS POR TI</h3>
+
+<p>Despreocúpate y disfruta del mejor género del mar</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<div class="footer-bottom">
+
+
+
+<div class="contacto">
+
+
+Carrera 1 #93-50 Chicó Alto, Bogotá<br>
+
+☎ Tel: (+57) 316 690 0508<br>
+
+✉ servicioalcliente@tramonti.com.co
+
+
+</div>
+
+
+
+<div class="redes">
+
+
+<img src="facebook.png">
+
+
+<img src="twitter.jpg">
+
+
+<img src="wasap.jpg">
+
+
+<img src="telegrama.png">
+
+
+</div>
+
+
+
+</div>
+
+
+
+</footer>
+
+
+
+
+</body>
+
+</html>
